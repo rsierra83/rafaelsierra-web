@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rafael Sierra · Consultoría IT y Desarrollo de Software</title>
+<meta name="description" content="Soluciones a medida para tus proyectos. Más de 15 años de experiencia en tecnología de la información, análisis de datos y desarrollo e implantación de software.">
+<meta property="og:title" content="Rafael Sierra · Consultoría IT y Desarrollo de Software">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://rafaelsierra.es/">
+<link rel="icon" href="logo100x100.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#inicio"><img src="logo100x100.png" alt="" width="40" height="40"><span><b>Rafael Sierra</b><small>Consultoría IT y Desarrollo de Software</small></span></a>
+  <nav><a href="#quiensoy">Conóceme</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacta</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+  <div class="eyebrow">Profesionalidad a su servicio</div>
+  <h1>Soluciones a medida para tus proyectos.</h1>
+  <p class="lead">Más de 15 años de experiencia en proyectos de tecnología de la información, análisis de datos y desarrollo e implantación de software.</p>
+  <a class="btn" href="#quiensoy">Conóceme mejor</a>
+  <div class="chips" aria-label="Lenguajes"><span>Java</span><span>C#</span><span>Python</span><span>Angular</span><span>JavaScript</span><span>C++</span><span>Node.js</span><span>SQL</span><span>PHP</span></div>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+  <div class="eyebrow">Explora</div><h2>Servicios</h2>
+  <div class="grid">
+    <div class="card"><h3>Dirección de proyectos</h3><p>Consultoría en metodologías de dirección de proyectos y servicios de TI.</p></div>
+    <div class="card"><h3>Desarrollo de software</h3><p>Desarrollo de utilidades software de propósito general, aplicaciones de escritorio, web y móvil.</p></div>
+    <div class="card"><h3>Implantación de software</h3><p>Estudio comparativo de soluciones comerciales y de software libre adaptadas a tu negocio.</p></div>
+    <div class="card"><h3>Integración de aplicaciones</h3><p>Análisis de integración de aplicaciones y desarrollo de soluciones.</p></div>
+    <div class="card"><h3>Diseño web y SEO</h3><p>Diseño de sitios web para pequeñas y medianas empresas.</p></div>
+    <div class="card"><h3>Tratamiento de datos</h3><p>Análisis, extracción, transformación y carga de datos. Business Intelligence.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="quiensoy"><div class="wrap">
+  <div class="eyebrow">Quién soy</div><h2>Conóceme mejor</h2>
+  <div class="about">
+    <img src="rafael_600.png" alt="Rafael Sierra Clemente" width="260" height="260">
+    <div>
+      <h3 style="text-transform:none;font-size:1.3rem">Profesional del software y de la gestión de proyectos.</h3>
+      <p>Soy Ingeniero de Telecomunicación, con máster MBA y certificaciones PMP®, ITIL® v3 foundation y Scrum Master.</p>
+      <p>He desarrollado mi carrera profesional como consultor IT con fuerte desempeño como coordinador de equipos de implantación de sistemas de información en el sector sanitario, realizando análisis, seguimiento, proponiendo soluciones y adaptando software a los circuitos de trabajo, tanto desde un punto de vista técnico como funcional.</p>
+      <p>Formado ampliamente en diferentes lenguajes de programación, servidores de aplicaciones, diseño de bases de datos relacionales, migraciones de datos, monitorización y análisis de rendimiento y un largo etcétera.</p>
+      <p>Dispongo de más de 15 años de experiencia en desarrollo de software, labores de consultoría y gestión del trabajo; y acreditado para desempeñar labores de dirección de proyectos y de equipos de trabajo.</p>
+      <p>Como freelance he realizado trabajos para diversos sectores y cometidos: trading, implantación de software en el sector legal, aplicaciones móviles Android, diseño web, entre otros.</p>
+      <p>Si buscas emprender un proyecto y necesitas un profesional en sistemas de información, no dudes en contactar.</p>
+    </div>
+  </div>
+  <div class="eyebrow" style="margin-top:48px">Descubre</div><h2>Experiencia acreditada</h2>
+  <div class="certs">
+    <div class="card"><h3>Máster en Administración y Dirección de empresas</h3><p>Habilidades de gestión y liderazgo, finanzas, marketing, recursos humanos, operaciones y estrategia empresarial.</p></div>
+    <div class="card"><h3>Scrum Master</h3><p>Certificación del marco de trabajo Scrum para proyectos ágiles, enfocados en la colaboración, adaptabilidad y entrega incremental de productos o servicios.</p></div>
+    <div class="card"><h3>ITIL</h3><p>Certificación de conocimientos en las mejores prácticas de gestión de servicios IT de una organización: ciclo de vida, gestión de incidentes, problemas, cambios y mejora continua.</p></div>
+    <div class="card"><h3>Project Manager Professional (PMP)</h3><p>Certificación de reconocimiento internacional para profesionales en gestión de proyectos: planificación, ejecución, control, liderazgo, comunicación y riesgos.</p></div>
+  </div>
+</div></section>
+
+<section id="valores"><div class="wrap">
+  <div class="eyebrow">Descubre</div><h2>Valores</h2>
+  <p class="lead">La tranquilidad de que tu proyecto estará en las mejores manos.</p>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>Profesionalidad</h3><p>Podrás sentir la diferencia que marca la profesionalidad en mis trabajos, ofreciendo soluciones personalizadas que superarán tus expectativas.</p></div>
+    <div class="card"><h3>Experiencia</h3><p>La experiencia permite ofrecer un servicio excepcional, con capacidad de analizar la realidad y desarrollar soluciones adaptadas a tus necesidades específicas que realmente funcionan.</p></div>
+    <div class="card"><h3>Flexibilidad</h3><p>El mundo está en constante cambio y lleno de nuevas oportunidades, por lo que es fundamental adaptarnos a las nuevas situaciones que se nos presentan y mantenernos siempre un paso por adelante.</p></div>
+    <div class="card"><h3>Innovación</h3><p>La innovación es el motor que impulsa el progreso y la evolución. Es la clave para ofrecer soluciones efectivas, eficientes y relevantes que realmente marquen la diferencia.</p></div>
+    <div class="card"><h3>Transparencia</h3><p>Como cliente tendrás la seguridad de estar completamente informado de cualquier aspecto relevante, con honestidad y sin rodeos, evitando sorpresas.</p></div>
+    <div class="card"><h3>Confianza</h3><p>No entendemos un servicio profesional sin un clima de franqueza, naturalidad y confianza; trabajando en estrecha colaboración para estar seguros de que tus necesidades y objetivos se cumplen.</p></div>
+  </div>
+</div></section>
+
+<section class="alt areas"><div class="wrap">
+  <div class="eyebrow">Software</div><h2>Líneas de trabajo e investigación</h2>
+  <p class="lead">Estas son mis principales áreas de trabajo sobre las que desarrollo mis proyectos de software. Me apasiona profundizar en estos temas y encontrar nuevas soluciones y enfoques.</p>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><img src="candlestick-150x150.png" alt="" width="64" height="64"><p>Indicadores y sistemas de trading desarrollados en lenguaje MQL.</p></div>
+    <div class="card"><img src="business-flowchat-150x150.png" alt="" width="64" height="64"><p>Consultoría e implantación de soluciones basadas en software.</p></div>
+    <div class="card"><img src="app.png" alt="" width="64" height="64"><p>Desarrollo de aplicaciones de escritorio, web y móviles.</p></div>
+    <div class="card"><img src="artificial_intelligence-150x150.png" alt="" width="64" height="64"><p>Big Data e Inteligencia Artificial.</p></div>
+  </div>
+</div></section>
+
+<section id="proyectos"><div class="wrap">
+  <div class="eyebrow">Explora</div><h2>Proyectos</h2>
+  <article class="proj"><a href="https://www.metatrader5.com/"><img src="metatrader-300x300.png" alt="MetaTrader" width="160" height="160"></a><div><h3>Metatrader 4 y 5</h3><div class="sub">Indicadores, asesores expertos y librerías</div><p>MetaTrader es una de las plataformas de trading más utilizadas en todo el mundo para el comercio de divisas y otros instrumentos financieros.</p><p>Permite desarrollar estrategias en un lenguaje propio (MQL) y automatizar todo el proceso de trading. He realizado numerosos proyectos para Metatrader tanto para particulares como para empresas, siendo una de mis principales especialidades.</p></div></article>
+  <article class="proj"><a href="https://spark.apache.org/"><img src="spark_mlib-300x215.jpg" alt="Apache Spark" width="160" height="115"></a><div><h3>Irascii</h3><div class="sub">Machine Learning para detección de infecciones postquirúrgicas</div><p>Este proyecto de Medicina Preventiva tiene por objeto aplicar el aprendizaje automático supervisado y árboles de decisión para poder detectar la sospecha de infección tras una intervención.</p><p>Está desarrollado con herramientas tales como Pentaho, MongoDB y Apache Spark.</p></div></article>
+  <article class="proj"><a href="https://librosrealidadb.wordpress.com/"><div style="width:100%;aspect-ratio:1;border-radius:8px;background:var(--bg2);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--acc)">RealidadB</div></a><div><h3>RealidadB</h3><div class="sub">Libros gratis en español</div><p>RealidadB es un proyecto altruista cuyo fin es la difusión de la Cultura en Español. Dispone de numerosos libros clásicos en Español en Google Play.</p><p>El proyecto consiste en el desarrollo de una plantilla de aplicación Android nativa y una utilidad de generación de aplicaciones.</p></div></article>
+  <article class="proj"><a href="https://www.legatum.net/"><img src="logo.jpg" alt="Legatum" width="160" height="160"></a><div><h3>Legatum</h3><div class="sub">Juristas y Consultores</div><p>Legatum es una empresa de servicios jurídicos y económicos, compuesta por abogados y consultores expertos de ámbito internacional.</p><p>He prestado servicios como consultor IT para el estudio íntegro de sus sistemas de información y propuesta de soluciones, tales como el cambio de aplicación de gestión, diseño de la web, y copias de seguridad.</p></div></article>
+</div></section>
+
+<section class="alt contact" id="contacto"><div class="wrap">
+  <div class="eyebrow">Contacto</div><h2>Hablamos</h2>
+  <p class="lead" style="margin:0 auto 18px">Si quieres saber más sobre mis servicios o tienes alguna consulta que realizarme, no dudes en contactar.</p>
+  <p><a class="mail" href="mailto:rsierra@rafaelsierra.es">rsierra@rafaelsierra.es</a></p>
+  <p><a href="https://t.me/rasicle">Telegram</a> · <a href="https://www.linkedin.com/in/rafaelsierraclemente/">LinkedIn</a> · <a href="https://twitter.com/rasicle">Twitter</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Rafael Sierra Clemente</b><br>Ingeniero Telecom. MBA. PMP.<br>Consultoría IT y Desarrollo de Software.<br>29602 – Marbella</div>
+  <div><a href="aviso-legal.html">Aviso legal</a><br><a href="privacidad.html">Política de privacidad</a><br><a href="cookies.html">Política de cookies</a></div>
+  <div>© 2026 Rafael Sierra Clemente<br>Todos los derechos reservados</div>
+</div></footer>
+</body>
+</html>
